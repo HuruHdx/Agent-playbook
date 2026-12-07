@@ -1,0 +1,9 @@
+# Obsidian 本地视图状态（避免公司/家里双机切换冲突）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
